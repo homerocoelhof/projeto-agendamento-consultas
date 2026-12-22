@@ -1,0 +1,13 @@
+# Arquivos de sistema
+Thumbs.db
+.DS_Store
+
+# IDE e editor
+.vscode/
+.idea/
+
+# Dependências e arquivos temporários
+node_modules/
+__pycache__/
+*.tmp
+*.log
