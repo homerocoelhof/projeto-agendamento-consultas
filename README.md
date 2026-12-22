@@ -1,17 +1,39 @@
-# Exercício - Gestão de Riscos em Projeto de Aplicativo Médico
+# projeto-agendamento-consultas
 
-Este repositório organiza os artefatos do exercício de gestão de riscos aplicado ao desenvolvimento de um aplicativo móvel para agendamento de consultas médicas.
+## Descrição do projeto
 
-## Estrutura
+O projeto consiste no desenvolvimento de um aplicativo móvel para agendamento de consultas médicas. O sistema inclui cadastro de usuários, gestão da agenda médica, agendamento de consultas, notificações e integração com um sistema externo de prontuário.
 
-- [Etapa 1 - Identificação de riscos](docs/01-identificacao-riscos.md)
-- [Etapa 2 - Análise qualitativa](docs/02-analise-riscos.md)
-- [Etapa 3 - Estratégias de resposta](docs/03-respostas-riscos.md)
-- [Etapa 4 - Comunicação aos stakeholders](docs/04-comunicacao-stakeholders.md)
+O projeto está em fase intermediária, conta com 4 desenvolvedores e 1 tester e possui uma integração crítica com o sistema externo de prontuário. Os principais desafios são instabilidade da API, alterações nos requisitos de agendamento e aumento da carga de trabalho da equipe.
 
-## Contexto resumido
+## Objetivo do exercício
 
-O projeto está em fase intermediária, conta com 4 desenvolvedores e 1 tester e possui uma integração crítica com um sistema externo de prontuário. Os principais desafios são instabilidade da integração, alterações de requisitos e sobrecarga da equipe.
+Aplicar, em um cenário realista de projeto de software, os conceitos de identificação, análise e resposta a riscos. O exercício também contempla a comunicação dos riscos e das ações do projeto para os stakeholders.
+
+## Organização do repositório
+
+- [README.md](README.md): apresentação do projeto, objetivo e estrutura do repositório.
+- [riscos/identificacao.md](riscos/identificacao.md): riscos identificados, descrição breve e contexto de ocorrência.
+- [riscos/analise.md](riscos/analise.md): probabilidade, impacto, prioridade e fatores condicionantes dos riscos.
+- [riscos/respostas.md](riscos/respostas.md): estratégias de resposta, justificativas e ações associadas.
+- [comunicacao/status-stakeholders.md](comunicacao/status-stakeholders.md): comunicação clara sobre contexto, riscos, ações e próximos passos.
+
+## Estrutura resumida
+
+```text
+projeto-agendamento-consultas/
+├── README.md
+├── riscos/
+│   ├── identificacao.md
+│   ├── analise.md
+│   └── respostas.md
+└── comunicacao/
+    └── status-stakeholders.md
+```
+
+## Histórico
+
+Os documentos são versionados por meio de commits no Git. O histórico permite acompanhar a evolução da atividade e a incorporação de ajustes.
 
 ## Escala utilizada na análise
 
